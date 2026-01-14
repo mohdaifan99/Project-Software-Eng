@@ -69,3 +69,21 @@
   - Training sessions  
   - Important updates  
 
+# Non Functional Requirements
+## 1.	Performance:
+  - Dashboards must load in under 2 seconds with ≤100 users.
+
+## 2.	Security:
+  - All personal and health data must be encrypted (in transit and at rest).
+
+## 3.	Usability:
+  - Coaches with no tech background can log performance in ≤5 minutes.
+
+## 4.	Reliability:
+  - System must be available 99.5% of the time during the sports season.
+
+## 5.	Scalability:
+  - Support up to 1,000 players and 50 coaches without slowdown.
+
+## 6.	Compatibility:
+  - Works on Chrome, Firefox, Edge, and mobile phones.
