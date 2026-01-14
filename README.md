@@ -1,0 +1,71 @@
+# Functional Requirements
+
+## 1. User Registration
+- The system shall allow users to register by providing their:
+  - Full name  
+  - Age  
+  - Sport type  
+  - Email address  
+  - Contact number  
+
+## 2. Player Profile Management
+- The system shall allow players or administrators to update player profiles, including:
+  - Full name  
+  - Age  
+  - Sport type  
+  - Medical notes  
+
+## 3. Team Creation and Management
+- The system shall allow administrators and coaches to create, edit, and manage teams.
+
+## 4. Coach Assignment
+- The system shall allow administrators to assign coaches to teams or individual players.
+
+## 5. Performance Metrics Logging
+- The system shall allow coaches to log player performance metrics such as:
+  - Speed  
+  - Stamina  
+  - Accuracy  
+  - Match scores  
+
+## 6. Player Availability Tracking
+- The system shall allow coaches to update and track player availability status:
+  - Available  
+  - Injured  
+  - Suspended  
+
+## 7. Training Session Scheduling
+- The system shall allow coaches to schedule training sessions with:
+  - Date  
+  - Time  
+  - Objectives  
+  - Attendance tracking  
+
+## 8. Tournament Management
+- The system shall allow administrators to create and manage tournaments, including:
+  - Name  
+  - Date  
+  - Venue  
+  - Participating teams  
+
+## 9. Match Result Recording
+- The system shall allow coaches or administrators to record match results, including:
+  - Scores  
+  - Winning team  
+  - MVP  
+
+## 10. Performance Report Generation
+- The system shall allow users to generate performance reports in:
+  - PDF format  
+  - CSV format  
+- Reports can be generated for players or teams over custom time periods.
+
+## 11. Automated Notifications
+- The system shall send automated notifications via:
+  - Email  
+  - SMS  
+- Notifications are for:
+  - Upcoming matches  
+  - Training sessions  
+  - Important updates  
+
