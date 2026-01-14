@@ -67,7 +67,17 @@
 - Notifications are for:
   - Upcoming matches  
   - Training sessions  
-  - Important updates  
+  - Important updates
+
+ ## 12.	Role-Based Access Control.
+- The system shall provide role-based access control with the following roles:
+- Admin (full system access).
+- Coach (manage assigned teams and players).
+- Player (view own profile and performance data).
+
+## 13.	Data Export and Backup.
+- The system shall allow administrators to export and securely back up all academy data.
+ 
 
 # Non Functional Requirements
 ## 1.	Performance:
